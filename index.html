@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christmas</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+      integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courgette&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <style>
+    @keyframes santa {
+      0% {
+        transform: translate(0, 0);
+      }
+      100% {
+        transform: translate(80px, -80px);
+      }
+    }
+    @keyframes santa1 {
+      0% {
+        transform: translate(0, 0);
+      }
+      100% {
+        transform: translate(-80px, 80px);
+      }
+    }
+    @keyframes swing {
+      0%,
+      100% {
+        transform: rotate(20deg);
+      }
+      50% {
+        transform: rotate(-20deg);
+      }
+    }
+    @keyframes swing2 {
+      0%,
+      100% {
+        /* transform: rotate(15deg); */
+      }
+      50% {
+        transform: rotate(-8deg);
+      }
+    }
+    .hanging {
+      position: absolute;
+      top: 0;
+      right: 50px;
+    }
+    .thread {
+      height: 200px;
+      width: 2px;
+      background-color: gold;
+      margin: auto;
+      top: 0;
+      right: 80px;
+    }
+    .ball {
+      /* position: absolute; */
+      width: 80px;
+      top: 0;
+      right: 80px;
+      transform-origin: top center;
+      animation: swing3 4s ease-in-out infinite alternate;
+    }
+    @keyframes swing3 {
+      from {
+        transform: rotate(-20deg);
+      }
+      to {
+        transform: rotate(20deg);
+      }
+    }
+  </style>
+  <body
+    style="font-family: Courgette, cursive"
+    class="bg-gradient-to-br from-lime-200 to-red-300 relative"
+  >
+    <header
+      class="border border-4 border-red-200 rounded-full mt-10 p-4 flex justify-between shadow-[2px_2px_10px_rgba(228,38,38,0.5)] relative"
+    >
+      <img
+        class="w-45 h-25 rounded-3xl animate__animated animate__backInLeft"
+        src="./assets/img1.png"
+        alt=""
+      />
+      <div>
+        <h1
+          class="text-center flex justify-center items-center text-6xl font-bold transition-all duration-500 animate-pulse text-red-500 text-transparent bg-clip-text bg-gradient-to-r from-lime-500 to-red-500"
+        >
+          Merry Christmas
+        </h1>
+        <nav class="flex justify-around">
+          <ul class="flex gap-10 mt-2">
+            <li class="text-red-500"><a href="">Home</a></li>
+            <li class="text-red-500"><a href="">Song</a></li>
+            <li class="text-red-500"><a href="">wishes</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <img
+        class="w-45 h-25 rounded-3xl animate__animated animate__backInRight"
+        src="./assets/Cozy Christmas Tree Wonderland.png"
+        alt=""
+      />
+    </header>
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-sm-6 col-md-4">
+          <section class="flex justify-around relative">
+            <div class="hanging">
+              <div class="thread"></div>
+              <img class="ball" src="./assets/ball.png" alt="" />
+            </div>
+            <img
+              class="h-100 w-40 abosolute animate-[swing2_5s_ease-in-out_infinite]"
+              src="./assets/Glossy Red Snowflake Christmas Ornament.png"
+              alt=""
+            />
+            <img
+              class="w-100 h-100 mt-10 animate-[santa_8s_ease-in-out_infinite_alternate]"
+              src="./assets/christmas_santa.png"
+              alt=""
+            />
+            <p
+              class="text-justify mt-20 text-2xl font-bold animate-[santa1_8s_ease-in-out_infinite_alternate] text-transparent bg-clip-text bg-gradient-to-r from-lime-600 to-red-600"
+            >
+              Snowflakes falling from the sky,<br />
+              Snowflakes falling from the sky,<br />
+              Christmas stars are shining high. <br />
+              Santa's coming, bells will ring, <br />
+              Joy and love is everything. <br />
+
+              Jingle bells, jingle bright,<br />
+              Christmas magic fills the night. <br />
+              Hearts are happy, dreams come true, <br />
+              Merry Christmas to all of you! 🎅🎄
+            </p>
+
+            <div class="absolute top-10 left-20 text-yellow-300 text-3xl">
+              ✨
+            </div>
+            <div class="absolute top-26 left-25 text-yellow-300 text-3xl">
+              ✨
+            </div>
+            <div class="absolute left-30 left-40 text-yellow-300 text-3xl">
+              ✨
+            </div>
+            <div class="absolute top-10 right-20 text-yellow-300 text-3xl">
+              ✨
+            </div>
+            <div class="absolute top-20 right-30 text-yellow-300 text-3xl">
+              ✨
+            </div>
+            <div class="absolute bottom-10 right-20 text-yellow-300 text-3xl">
+              ✨
+            </div>
+            <div class="absolute bottom-25 right-20 text-yellow-300 text-3xl">
+              ✨
+            </div>
+          </section>
+          <div class="flex justify-around mt-10 items-center">
+            <div class="text-lg text-lime-900">
+              <h1>✨ Spread Love & Happiness ❤️</h1>
+              <h1>🎁 Believe in Christmas Magic!</h1>
+              <h1>🌟 Shine Bright Like Christmas Lights!</h1>
+            </div>
+            <div>
+              <img
+                class="w-80 h-50 animate-[swing_8s_ease-in-out_infinite]"
+                src="./assets/a_clean_cute_high_resolution_cartoon_3d_style_c.png"
+                alt=""
+              />
+            </div>
+
+            <div class="text-lg text-red-700">
+              <h1>✨ Make Every Moment Magical!</h1>
+              <h1>🌟 Christmas Dreams Come True!</h1>
+              <h1>🎁 Happiness is the Best Gift!</h1>
+            </div>
+          </div>
+          <footer class="mx-8 mb-5">
+            <h1 class="text-xl font-bold text-center text-red-500">
+              ✨ A Little Christmas Magic
+            </h1>
+            <p class="text-lg">
+              Once upon a Christmas night, when the stars sparkled brighter and
+              snowflakes danced in the air, a little magic filled every heart.
+              The world became warmer with love, brighter with smiles, and
+              sweeter with little moments of joy. Christmas reminds us that the
+              greatest gifts are not wrapped in boxes, but found in kindness,
+              love, laughter, and togetherness. May your days sparkle with magic
+              and your heart shine with happiness. Merry Christmas! 🎅
+            </p>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
